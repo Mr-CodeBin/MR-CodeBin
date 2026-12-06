@@ -14,7 +14,7 @@
 ---
 
 
-- :telescope: I’m in final year studying Btech CSE Core and contributing to frontend for building Mobile applications.
+- :telescope: I’m software engineer and designer by passion and contributing towards building applications that help others.
 
 - :seedling: Exploring Flutter, Backend, Blender.
 
